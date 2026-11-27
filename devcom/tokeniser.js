@@ -3,7 +3,7 @@ export function tokeniser(mots){
         "le", "la", "les", "un", "une", "des", "et", "ou", "mais", "donc", "or", "ni", "car",
         "a", "de", "en", "dans", "sur", "sous", "avec", "pour", "par", "chez", "vers",
         "je", "tu", "il", "elle", "nous", "vous", "ils", "elles","on","ce","cette","ces","mon","ton",
-        "son","notre","votre","leur",
+        "son","notre","votre","leur","est","quelle",
         "qui", "que", "quoi", "dont", "ou", "quand", "comment", "combien",
         "si", "alors", "ainsi", "tandis", "pendant", "depuis", "avant", "apres",
     ]);
