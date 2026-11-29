@@ -1,4 +1,4 @@
-export const connaissances = [
+export const kconnaissances = [
     {
         nom: "Luanda",
         sujet: "RDC",

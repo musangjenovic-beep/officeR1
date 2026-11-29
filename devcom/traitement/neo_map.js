@@ -1,6 +1,5 @@
 import { cal_score,ver_score } from "./score.js";
-import { connaissances } from "./connaisence.js";
-
+import { connaissances } from "./connaisence.js"
 export function a_map(token){
 const resultat=connaissances.map(function(info){
     return{

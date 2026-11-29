@@ -1,0 +1,154 @@
+body{
+background-color: #172847;
+height: 100vh;
+}
+.box{
+    width: 90%;
+    height: 10px;
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    padding: 20px;
+    bottom: 5px;
+    padding-top: 60px;
+    
+}
+input{
+    width: 88%;
+    height: 40px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 20px;
+    padding:0 5px;
+    font-size: 15px;
+    outline: none;
+}
+.btn_env{
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: #fff;
+    border-radius: 20px;
+}
+.rps{
+    border-radius: 12px; 
+    font-size: 100%;
+    padding: 5px;
+    max-width: 100%;
+    align-self: flex-start;
+    word-wrap: break-word;
+    color: rgb(212, 220, 227);
+}
+.prs{
+   background-color: rgb(20, 50, 149);
+    border-radius:20px 20px 0; 
+    font-size: 100%;
+    padding: 10px 15px;
+    max-width: 70%;
+    align-self: flex-end;
+    word-wrap: break-word;
+    color: rgb(226, 222, 222);
+}
+.box_msg{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    gap: 8px;
+    height: 86dvh;
+    margin: 20px auto;
+    width: 100%;
+    position: relative;
+}
+button:disabled{
+    color: #888;
+    cursor: await;
+    opacity: 0.7;
+}
+form{
+    background-color: #fff;
+    height: 40px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    border-radius: 18px;
+}
+.acc{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 40;
+    width: 300px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #888;
+    
+}
+
+.cadre{
+    height: 80px;
+    width: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+.brr{
+    background-color: red;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: anbrr 2s ease 0.8s infinite alternate;
+}
+@keyframes anbrr {
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(-30px);
+    }
+}
+.bjj{
+    background-color: rgb(222, 236, 18);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: anbjj 2s ease 1s infinite alternate;
+}
+@keyframes anbjj {
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform:translateY(-30px);
+    }
+}
+.bbb{
+    background-color: rgb(99, 22, 253);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: anbbb 2s ease 1.2s infinite alternate;
+}
+@keyframes anbbb {
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-30px);
+    }
+}

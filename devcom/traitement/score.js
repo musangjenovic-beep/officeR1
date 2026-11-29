@@ -32,3 +32,23 @@ export function ver_score(token,connaissance){
     
     return score
 }
+export function cat_score(base){
+    let compteur={};
+    for(objet of base){
+        let categ=objet.categorie;
+        if(compteur[categ]){
+            compteur[categ]++;
+        }else{
+            compteur[categ]=1;
+        }
+    }
+    let gagnant =null;
+    let max=0;
+    for(let cat in compteur){
+        if(compteur[cat]>max){
+            max=compteur[cat];
+            gagnant=cat;
+        }
+    } 
+    return gagnant;
+}
